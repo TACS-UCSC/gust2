@@ -1,0 +1,217 @@
+{
+ "source": "WeatherBench2 ERA5 1959-2023_01_10-full_37-1h-512x256_equiangular_conservative.zarr",
+ "shard": "blocks/%05d.npy, block b holds frames b*48 .. b*48+47",
+ "array": "(48, 36, 256, 512) float16 = (time, channel, latitude, longitude)",
+ "latitude": "south to north, -89.6484375 to 89.6484375",
+ "longitude": "eastward from 0, 0.0000000 to 359.2968750",
+ "frame_index": "hours since 1959-01-01T00 UTC",
+ "values": "standardized: (x - mean) / std with stats.json; physical = value * std + mean",
+ "precipitation": "tp6h_log = log(1 + P6/1e-5), P6 in metres = sum of hourly total_precipitation (negatives clipped to 0) over the 6 hours ending at the frame time",
+ "first_valid_frame": 12,
+ "split_frames": {
+  "train": [
+   12,
+   508440
+  ],
+  "val": [
+   508440,
+   525960
+  ],
+  "test": [
+   525960,
+   561024
+  ],
+  "unused": [
+   561024,
+   561264
+  ]
+ },
+ "n_frames": 561264,
+ "n_blocks": 11693,
+ "block": 48,
+ "channels": [
+  "u10",
+  "u50",
+  "u200",
+  "u300",
+  "u500",
+  "u700",
+  "u850",
+  "u1000",
+  "v10",
+  "v50",
+  "v200",
+  "v300",
+  "v500",
+  "v700",
+  "v850",
+  "v1000",
+  "t10",
+  "t50",
+  "t200",
+  "t300",
+  "t500",
+  "t700",
+  "t850",
+  "t1000",
+  "z10",
+  "z50",
+  "z200",
+  "z300",
+  "z500",
+  "z700",
+  "z850",
+  "z1000",
+  "t2m",
+  "msl",
+  "tp6h_log",
+  "tcwv"
+ ],
+ "channel_source": [
+  [
+   "u_component_of_wind",
+   5
+  ],
+  [
+   "u_component_of_wind",
+   8
+  ],
+  [
+   "u_component_of_wind",
+   14
+  ],
+  [
+   "u_component_of_wind",
+   17
+  ],
+  [
+   "u_component_of_wind",
+   21
+  ],
+  [
+   "u_component_of_wind",
+   25
+  ],
+  [
+   "u_component_of_wind",
+   30
+  ],
+  [
+   "u_component_of_wind",
+   36
+  ],
+  [
+   "v_component_of_wind",
+   5
+  ],
+  [
+   "v_component_of_wind",
+   8
+  ],
+  [
+   "v_component_of_wind",
+   14
+  ],
+  [
+   "v_component_of_wind",
+   17
+  ],
+  [
+   "v_component_of_wind",
+   21
+  ],
+  [
+   "v_component_of_wind",
+   25
+  ],
+  [
+   "v_component_of_wind",
+   30
+  ],
+  [
+   "v_component_of_wind",
+   36
+  ],
+  [
+   "temperature",
+   5
+  ],
+  [
+   "temperature",
+   8
+  ],
+  [
+   "temperature",
+   14
+  ],
+  [
+   "temperature",
+   17
+  ],
+  [
+   "temperature",
+   21
+  ],
+  [
+   "temperature",
+   25
+  ],
+  [
+   "temperature",
+   30
+  ],
+  [
+   "temperature",
+   36
+  ],
+  [
+   "geopotential",
+   5
+  ],
+  [
+   "geopotential",
+   8
+  ],
+  [
+   "geopotential",
+   14
+  ],
+  [
+   "geopotential",
+   17
+  ],
+  [
+   "geopotential",
+   21
+  ],
+  [
+   "geopotential",
+   25
+  ],
+  [
+   "geopotential",
+   30
+  ],
+  [
+   "geopotential",
+   36
+  ],
+  [
+   "2m_temperature",
+   null
+  ],
+  [
+   "mean_sea_level_pressure",
+   null
+  ],
+  [
+   "total_precipitation",
+   null
+  ],
+  [
+   "total_column_water_vapour",
+   null
+  ]
+ ],
+ "stats_sha256": "50bbaa14ccb37c3d6a332b3d68745c5122e51358c1617cfec3a35972e0201051"
+}

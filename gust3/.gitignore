@@ -1,0 +1,7 @@
+.venv/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+analysis/lucie/**/*.npy
+analysis/climate/lucie/trace/
+analysis/era5_supp/era5_supp.npz
