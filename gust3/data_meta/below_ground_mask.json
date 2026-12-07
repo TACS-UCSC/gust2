@@ -1,0 +1,16 @@
+{
+ "levels_hPa": [
+  1000,
+  850,
+  700
+ ],
+ "margin_hPa": 0.0,
+ "rule": "True where mean surface pressure over the training frames < level + margin",
+ "frames": 508428,
+ "array": "(3, 256, 512) bool = (level, latitude south to north, longitude)",
+ "area_fraction": [
+  0.32986521177426803,
+  0.045615442090311514,
+  0.01721319799964175
+ ]
+}

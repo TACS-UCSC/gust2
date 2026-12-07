@@ -1,0 +1,20 @@
+[project]
+name = "gust3tok"
+version = "0.1.0"
+description = "GUST-3 tokenizer: multi-scale residual quantization of ERA5 (JAX, Equinox)"
+requires-python = ">=3.11"
+dependencies = ["jax", "equinox", "optax", "numpy", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest", "torch", "einops", "tqdm"]
+log = ["wandb"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["gust3tok"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
